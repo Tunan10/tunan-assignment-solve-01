@@ -166,6 +166,7 @@ a {
   align-items: center;
   justify-content: center;
   margin-left: 40%;
+  margin-top: 69.5px;
 }
 .card img {
   width: 32px;
@@ -192,12 +193,129 @@ a {
 }
 #brain-box .brain-content {
   display: flex;
+  justify-content: left;
   width: 85%;
   max-width: 1360px;
   margin: 0 auto;
+  gap: 60px;
 }
 .brain-img {
   width: 600px;
   height: 600px;
   border-radius: 12px;
+  margin-bottom: 120px;
+}
+.brain-text {
+  padding: 102px 0;
+}
+.green-head {
+  font-size: 16px;
+  color: #30b868;
+}
+.brain-text h2 {
+  font-size: 48px;
+  color: #001931;
+  font-weight: bold;
+  margin-top: 16px;
+}
+.brain-bio {
+  font-size: 16px;
+  color: #627382;
+  margin-top: 16px;
+}
+.check-text ul,
+li {
+  list-style: none;
+}
+
+.first-point {
+  margin-top: 40px;
+}
+ul,
+li,
+p {
+  margin-top: 16px;
+}
+#mark {
+  background-color: #30b868;
+  height: 16px;
+  width: 14.76px;
+  border-radius: 50%;
+  color: #ffffff;
+}
+#challenge {
+  width: 85%;
+  max-width: 1360px;
+  margin: 0 auto;
+  background-color: #f7f6f2;
+  margin-bottom: 120px;
+}
+.challenge-main {
+  text-align: center;
+  padding-top: 80px;
+}
+.challenge-main h1 {
+  font-size: 40px;
+  font-weight: bold;
+}
+.challenge-main p {
+  font-size: 16px;
+  margin-top: 16px;
+  color: #627382;
+}
+.challenge-main button {
+  width: 194px;
+  height: 52px;
+  border-style: none;
+  background-color: #30b868;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 4px;
+  margin-top: 24px;
+}
+.challenge-last-text {
+  padding-bottom: 80px;
+}
+footer {
+  background-color: #001931;
+  width: 100%;
+  height: 348px;
+}
+.footer-text {
+  width: 85%;
+  max-width: 1360px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 120px;
+}
+.footer-text img {
+  width: 139px;
+  height: 60px;
+}
+.footer-text p {
+  color: #ffffff;
+  font-size: 20px;
+}
+.social-icons {
+  display: flex;
+  gap: 16px;
+}
+.social-icons i {
+  color: #f7f6f2;
+}
+hr {
+  width: 85%;
+  max-width: 1360px;
+  margin: 0 auto;
+  margin-top: 80px;
+  background-color: #0c2237;
+}
+.footer {
+  text-align: center;
+  color: #ffffff;
+  font-size: 16px;
+  margin-top: 30px;
 }
